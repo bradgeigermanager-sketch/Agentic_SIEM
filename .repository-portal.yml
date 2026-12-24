@@ -1,0 +1,64 @@
+version: 1
+repository: bradgeigermanager-sketch/Agentic_SIEM
+title: Agentic SIEM and Cyber-Physical Security Architecture
+description: A collection of agent, skill and operation manifests, DAG architecture notes, technical registries and implementation sketches for a modular SIEM and cyber-physical security ecosystem.
+welcome: The numbered source documents represent successive and overlapping design materials. The portal preserves them individually; it does not collapse revisions or imply that proposed agents, integrations or response actions are implemented or safe for production.
+start_here:
+  - README.md
+  - "15.txt"
+  - "14.txt"
+  - "12.txt"
+  - "10.txt"
+  - "9.txt"
+sections:
+  - id: overview
+    title: Project overview
+    include: [README.md]
+  - id: agent-components
+    title: Agent component and skill implementation sketches
+    include: ["1.txt", "2.txt", "3.txt", "4.txt", "5.txt", "6.txt", "7.txt", "8.txt"]
+  - id: agent-and-skill-inventory
+    title: Agent, skill and operation inventories
+    include: ["9.txt", "10.txt", "11.txt", "13.txt"]
+  - id: architecture-and-integrity
+    title: DAG architecture, graph-as-code and validation standards
+    include: ["12.txt", "14.txt", "15.txt"]
+titles:
+  "1.txt": "Emergency Management Agent Components"
+  "2.txt": "Business Office Suite Agent Components"
+  "3.txt": "Remediation Response Agent — Initial Components"
+  "4.txt": "Proactive Threat Hunting Agent Components"
+  "5.txt": "Knowledge Memory Agent Components"
+  "6.txt": "Remediation Response Agent — Validation-First Components"
+  "7.txt": "Autonomous Investigator Agent Components"
+  "8.txt": "Triage Enrichment Agent Components"
+  "9.txt": "Master Inventory of 24 Agents, Skills and Operations"
+  "10.txt": "Technical SIEM Manifest — Agent Node and Edge Registry"
+  "11.txt": "Municipal Police Flight Agentic SIEM Graph Manifest"
+  "12.txt": "Unified Agentic SIEM and Cyber-Physical Registry"
+  "13.txt": "Enhanced Cross-Domain Agent Manifests"
+  "14.txt": "Unified Agentic Cyber-Physical SIEM Ecosystem"
+  "15.txt": "Integrated Cyber-Physical SIEM Manifest"
+overrides:
+  README.md: {category: overview, tags: [start-here]}
+  "1.txt": {category: agent-component, tags: [emergency-management, disaster-coordination]}
+  "2.txt": {category: agent-component, tags: [business-operations, procurement, hr, finance]}
+  "3.txt": {category: agent-component, tags: [remediation, response, playbooks]}
+  "4.txt": {category: agent-component, tags: [threat-hunting, anomaly-detection]}
+  "5.txt": {category: agent-component, tags: [memory, rag, feedback]}
+  "6.txt": {category: agent-component, tags: [remediation, validation-first]}
+  "7.txt": {category: agent-component, tags: [investigation, hypotheses, telemetry]}
+  "8.txt": {category: agent-component, tags: [triage, normalization, enrichment]}
+  "9.txt": {category: inventory, tags: [agent-registry, skills, operations]}
+  "10.txt": {category: architecture-manifest, tags: [dag, node-edge-registry]}
+  "11.txt": {category: domain-manifest, tags: [municipal, cyber-physical]}
+  "12.txt": {category: architecture-manifest, tags: [unified-registry, dag]}
+  "13.txt": {category: domain-manifest, tags: [cross-domain, enhancements]}
+  "14.txt": {category: architecture-manifest, tags: [cyber-physical, dag]}
+  "15.txt": {category: architecture-manifest, tags: [validation, graph-as-code]}
+exclude:
+  - "**/.env"
+  - "**/*.pem"
+  - "**/*.key"
+  - "**/*credentials*"
+  - "**/*secret*"
